@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Hotel Eclipse - Inicio</title>
+
+<style>
+
+body{
+font-family: 'Segoe UI', sans-serif;
+margin:0;
+background:#0b0c10;
+color:#ffffff;
+}
+
+header{
+background:#111;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:2px solid #444;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#f1c40f;
+}
+
+nav{
+display:flex;
+align-items:center;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#f1c40f;
+}
+
+.login-btn{
+background:#f1c40f;
+color:black;
+padding:8px 15px;
+border-radius:6px;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.login-btn:hover{
+background:#d4ac0d;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+url("https://images.unsplash.com/photo-1551882547-ff40c63fe5fa");
+background-size:cover;
+background-position:center;
+height:420px;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:48px;
+color:#f1c40f;
+}
+
+.container{
+width:85%;
+margin:auto;
+margin-top:50px;
+}
+
+.servicios{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.card{
+background:#16181d;
+padding:25px;
+border-radius:10px;
+flex:1;
+min-width:220px;
+text-align:center;
+box-shadow:0 4px 12px rgba(0,0,0,0.6);
+}
+
+.card h3{
+color:#f1c40f;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+background:#f1c40f;
+color:black;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.btn:hover{
+background:#d4ac0d;
+}
+
+footer{
+margin-top:60px;
+background:#111;
+text-align:center;
+padding:20px;
+border-top:2px solid #444;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Hotel Eclipse</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="reservas.php">Reservar</a>
+
+<a href="#">Contacto</a>
+<a href="login.php" class="login-btn">Iniciar sesión</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+<h1>Bienvenido a Hotel Eclipse</h1>
+<p>Una experiencia única bajo el cielo nocturno</p>
+<a href="reservas.php" class="btn">Reservar ahora</a>
+</div>
+
+</section>
+
+<div class="container">
+
+<h2>Sobre Nosotros</h2>
+
+<p>
+Hotel Eclipse ofrece una experiencia única de descanso y comodidad. Nuestro sistema
+de reservación en línea permite consultar habitaciones disponibles y realizar pagos
+seguros mediante PayPal o Mercado Pago, con confirmación automática de la reserva.
+</p>
+
+<h2>Nuestros Servicios</h2>
+
+<div class="servicios">
+
+<div class="card">
+<h3>Habitaciones de lujo</h3>
+<p>Diferentes tipos de habitaciones diseñadas para tu comodidad.</p>
+</div>
+
+<div class="card">
+<h3>Reservación en línea</h3>
+<p>Reserva tu habitación fácilmente desde nuestra plataforma.</p>
+</div>
+
+<div class="card">
+<h3>Pagos seguros</h3>
+<p>Realiza pagos con PayPal o Mercado Pago con confirmación automática.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<p>© 2026 Hotel Eclipse | Sistema de reservaciones</p>
+
+</footer>
+
+</body>
+</html>
